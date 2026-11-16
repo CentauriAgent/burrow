@@ -2,3 +2,6 @@ target/
 *.deb
 .DS_Store
 *.log
+
+# signing secrets (never commit)
+*.keystore
